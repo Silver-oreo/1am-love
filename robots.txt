@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://silver-oreo.github.io/1am-love/sitemap.xml
