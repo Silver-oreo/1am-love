@@ -1,4 +1,4 @@
-/* 새벽 한 시의 사랑 — shared behaviour */
+/* Between Us, After — shared behaviour */
 (function () {
   "use strict";
 
