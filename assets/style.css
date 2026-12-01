@@ -89,8 +89,8 @@ img{display:block;max-width:100%}
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .hero-img{width:100%;height:min(62vh,560px);object-fit:cover;filter:saturate(.94)}
-.hero-fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,18,25,.15) 0%,rgba(13,18,25,.25) 45%,var(--bg) 100%)}
-html[data-theme="paper"] .hero-fade{background:linear-gradient(180deg,rgba(244,239,227,.05) 0%,rgba(244,239,227,.25) 45%,var(--bg) 100%)}
+.hero-fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,18,25,.10) 0%,rgba(13,18,25,.30) 40%,rgba(13,18,25,.82) 80%,var(--bg) 100%)}
+html[data-theme="paper"] .hero-fade{background:linear-gradient(180deg,rgba(244,239,227,.06) 0%,rgba(244,239,227,.34) 40%,rgba(244,239,227,.90) 80%,var(--bg) 100%)}
 .hero-copy{position:absolute;left:0;right:0;bottom:26px;text-align:center;padding:0 22px}
 .hero-kicker{font-family:var(--sans);font-size:.68rem;letter-spacing:.32em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
 .hero-title{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.35;margin:0 0 10px;font-weight:600;letter-spacing:.01em;text-shadow:0 2px 30px rgba(0,0,0,.45)}
