@@ -157,7 +157,7 @@ html[data-theme="paper"] .hero-title{text-shadow:0 1px 3px rgba(255,255,255,.75)
 .prose .beat{text-align:center;color:var(--accent);letter-spacing:.6em;margin:2.2em 0;opacity:.75}
 
 figure.scene{margin:2.6em 0}
-figure.scene img{border-radius:10px;box-shadow:var(--shadow)}
+figure.scene img{border-radius:10px;box-shadow:var(--shadow);width:100%;height:auto}
 figure.scene figcaption{font-family:var(--sans);font-size:.74rem;color:var(--ink-dim);text-align:center;margin-top:10px;letter-spacing:.04em}
 
 .art-end{margin:44px 0 0;text-align:center}
