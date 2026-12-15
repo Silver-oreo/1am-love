@@ -68,7 +68,9 @@
       if (!items.length) {
         var empty = document.createElement("p");
         empty.className = "hint";
-        empty.textContent = "아직 남겨진 문장이 없습니다. 이 화를 덮기 전에, 한 줄만 두고 가세요.";
+        empty.textContent = (document.documentElement.getAttribute("lang") === "ja")
+          ? "まだ残された一文はありません。この話を閉じる前に、一行だけ置いていってください。"
+          : "아직 남겨진 문장이 없습니다. 이 화를 덮기 전에, 한 줄만 두고 가세요.";
         list.appendChild(empty);
         return;
       }
@@ -103,5 +105,66 @@
       render();
     });
     render();
+    window.__buaNotesRender = render;
   }
 })();
+
+/* ---------- language: 한국어 / 日本語 ---------- */
+(function () {
+  var KEY = "1am-lang";
+  var q = new URLSearchParams(location.search);
+  var lang = q.get("lang");
+  if (lang !== "ja" && lang !== "ko") {
+    try { lang = localStorage.getItem(KEY); } catch (e) { lang = null; }
+  }
+  if (lang !== "ja") lang = "ko";
+
+  function applyJa(on) {
+    document.documentElement.setAttribute("lang", on ? "ja" : "ko");
+    var nodes = document.querySelectorAll("[data-ja]");
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i], tag = el.tagName;
+      if (tag === "META") {
+        if (el.dataset.koContent === undefined) el.dataset.koContent = el.getAttribute("content") || "";
+        el.setAttribute("content", on ? el.dataset.ja : el.dataset.koContent);
+      } else if (tag === "TITLE") {
+        if (el.dataset.koText === undefined) el.dataset.koText = el.textContent;
+        el.textContent = on ? el.dataset.ja : el.dataset.koText;
+      } else {
+        if (el.dataset.koHtml === undefined) el.dataset.koHtml = el.innerHTML;
+        el.innerHTML = on ? el.dataset.ja : el.dataset.koHtml;
+      }
+    }
+    var ph = document.querySelectorAll("[data-ja-ph]");
+    for (var j = 0; j < ph.length; j++) {
+      var f = ph[j];
+      if (f.dataset.koPh === undefined) f.dataset.koPh = f.getAttribute("placeholder") || "";
+      f.setAttribute("placeholder", on ? f.dataset.jaPh : f.dataset.koPh);
+    }
+    var btns = document.querySelectorAll(".lang-switch button");
+    for (var k = 0; k < btns.length; k++) {
+      var b = btns[k], active = b.getAttribute("data-lang") === (on ? "ja" : "ko");
+      if (active) b.classList.add("on"); else b.classList.remove("on");
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    }
+    if (typeof window.__buaNotesRender === "function") window.__buaNotesRender();
+  }
+
+  function go(next) {
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    try {
+      var u = new URL(location.href);
+      if (next === "ja") u.searchParams.set("lang", "ja");
+      else u.searchParams.delete("lang");
+      history.replaceState(null, "", u.toString());
+    } catch (e) {}
+    applyJa(next === "ja");
+  }
+
+  var sw = document.querySelectorAll(".lang-switch button");
+  for (var i = 0; i < sw.length; i++) {
+    sw[i].addEventListener("click", function () { go(this.getAttribute("data-lang")); });
+  }
+  applyJa(lang === "ja");
+})();
+
