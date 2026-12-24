@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261216b">
+<link rel="stylesheet" href="assets/style.css?v=20261224a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
 <script>try{var t=localStorage.getItem('1am-theme');if(t==='paper')document.documentElement.setAttribute('data-theme','paper');}catch(e){}</script>
 </head>
@@ -26,33 +26,67 @@
 <header class="site-header">
   <div class="header-in">
     <a class="brand" href="index.html"><b>Between Us, After</b><span>BUA</span></a>
-    <nav class="nav">
-      <a href="s2-ep-01.html" style="color:var(--ink)" data-ja="S2 第1話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 1화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-02.html" data-ja="S2 第2話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 2화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-03.html" data-ja="S2 第3話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 3화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-04.html" data-ja="S2 第4話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 4화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-05.html" data-ja="S2 第5話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 5화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-06.html" data-ja="S2 第6話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 6화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-07.html" data-ja="S2 第7話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 7화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-08.html" data-ja="S2 第8話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 8화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-09.html" data-ja="S2 第9話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 9화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-10.html" data-ja="S2 第10話 &lt;span class=&quot;badge&quot;&gt;先行公開&lt;/span&gt;">S2 10화 <span class="badge">웹 선공개</span></a>
-      <a href="ep-01.html" class="hide-sm" data-ja="第1話">1화</a>
-      <a href="ep-02.html" data-ja="第2話">2화</a>
-      <a href="ep-03.html" data-ja="第3話">3화</a>
-      <a href="ep-04.html" data-ja="第4話">4화</a>
-      <a href="ep-05.html" data-ja="第5話">5화</a>
-      <a href="ep-06.html" data-ja="第6話">6화</a>
-      <a href="ep-07.html" data-ja="第7話">7화</a>
-      <a href="ep-08.html" data-ja="第8話">8화</a>
-      <a href="ep-09.html" data-ja="第9話">9화</a>
-      <a href="ep-10.html" data-ja="第10話 &lt;span class=&quot;badge&quot;&gt;最終話&lt;/span&gt;">10화 <span class="badge">최종화</span></a>
-      <a href="about.html" class="hide-sm" data-ja="この場所">이 공간</a>
+    <div class="header-tools">
       <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="ko" class="on" aria-pressed="true">한국어</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button></span>
       <button class="theme-toggle" type="button" aria-label="종이 모드로 보기">☀</button>
-    </nav>
+      <button class="menu-toggle" type="button" aria-controls="site-drawer" aria-expanded="false"><span class="menu-ico" aria-hidden="true"></span><span class="menu-txt" data-ja="目次">목차</span></button>
+    </div>
   </div>
 </header>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="site-drawer" id="site-drawer" aria-label="목차" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="drawer-title" data-ja="目次">목차</span>
+    <button class="drawer-close" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="drawer-scroll">
+    <section class="drawer-group">
+      <h2 class="drawer-season">
+        <span class="ds-kicker">SEASON 2</span>
+        <span class="ds-name" data-ja="私たちはいつも、一駅ずつ遅かった">우리는 항상 한 정거장씩 늦었다</span>
+        <span class="ds-sub" data-ja="毎週月・水・金 21時 · 第10話（完結）">매주 월·수·금 밤 9시 · 10화 최종화</span>
+      </h2>
+      <ol class="drawer-list">
+          <li><a class="drawer-link" href="s2-ep-01.html"><span class="dl-no">EP.01</span><span class="dl-title" data-ja="あの日、君は降りなかった。">그날, 너는 내리지 않았다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-02.html"><span class="dl-no">EP.02</span><span class="dl-title" data-ja="同じ駅で降りますか？">우리, 같은 역에서 내려요?</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-03.html"><span class="dl-no">EP.03</span><span class="dl-title" data-ja="友達だから言えること。">친구라서 할 수 있는 말</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-04.html"><span class="dl-no">EP.04</span><span class="dl-title" data-ja="本当は、私も気づいていた。">사실은 나도 알고 있었다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-05.html"><span class="dl-no">EP.05</span><span class="dl-title" data-ja="君に紹介された恋人。">너에게 소개받은 여자친구</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-06.html"><span class="dl-no">EP.06</span><span class="dl-title" data-ja="今度は、僕が去る番だった。">이번에는 내가 떠날 차례였다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-07.html"><span class="dl-no">EP.07</span><span class="dl-title" data-ja="行かないでと言っていたら。">가지 말라고 했다면</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-08.html"><span class="dl-no">EP.08</span><span class="dl-title" data-ja="送れなかった言葉はどこへ行くんだろう。">보내지 못한 말은 어디로 갈까</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-09.html"><span class="dl-no">EP.09</span><span class="dl-title" data-ja="どうして私たちは、いつも遅かったんだろう。">우리는 왜 항상 늦었을까</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-10.html"><span class="dl-no">EP.10</span><span class="dl-title" data-ja="今日は同じ駅で降りよう。">이번 역에서는 내리지 않을게</span><span class="dl-badge is-accent" data-ja="先行公開">웹 선공개</span></a></li>
+      </ol>
+    </section>
+    <section class="drawer-group">
+      <h2 class="drawer-season">
+        <span class="ds-kicker">SEASON 1</span>
+        <span class="ds-name" data-ja="氷は少なめで">얼음은 조금만</span>
+        <span class="ds-sub" data-ja="全10話 完結">전 10화 완결</span>
+      </h2>
+      <ol class="drawer-list">
+          <li><a class="drawer-link" href="ep-01.html"><span class="dl-no">EP.01</span><span class="dl-title" data-ja="私たち、もうやめようか。">우리 그만할까?</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-02.html"><span class="dl-no">EP.02</span><span class="dl-title" data-ja="今も、二つ手に取る。">아직도 두 개를 집는다</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-03.html"><span class="dl-no">EP.03</span><span class="dl-title" data-ja="もう、四つで足りるから。">이제 네 개면 충분해서</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-04.html"><span class="dl-no">EP.04</span><span class="dl-title" data-ja="氷は少なめでお願いします。">얼음은 조금만 넣어주세요</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-05.html"><span class="dl-no">EP.05</span><span class="dl-title" data-ja="卵は六個入りで。">계란은 여섯 개짜리로</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-06.html"><span class="dl-no">EP.06</span><span class="dl-title" data-ja="タオルはそう干すんじゃないよ。">수건은 그렇게 너는 게 아니야</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-07.html"><span class="dl-no">EP.07</span><span class="dl-title" data-ja="着いたら連絡してね。">도착하면 연락해</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-08.html"><span class="dl-no">EP.08</span><span class="dl-title" data-ja="大丈夫って、何回言ったんだろう。">괜찮다는 말이 늘었다</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-09.html"><span class="dl-no">EP.09</span><span class="dl-title" data-ja="久しぶり。元気にしてる？">오랜만이야. 잘 지내?</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-10.html"><span class="dl-no">EP.10</span><span class="dl-title" data-ja="氷は、今も少なめ？">아직도 얼음은 조금만 넣어?</span><span class="dl-badge is-accent" data-ja="最終話">최종화</span></a></li>
+      </ol>
+    </section>
+    <section class="drawer-group">
+      <div class="drawer-extra">
+        <a href="about.html"><span data-ja="この場所">이 공간</span><span aria-hidden="true">→</span></a>
+        <a class="yt" href="https://www.youtube.com/@between_us_after" target="_blank" rel="noopener"><span data-ja="YouTube チャンネル">유튜브 채널</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div>
+</aside>
 
 <section class="hero">
   <img class="hero-img" src="assets/img/hero-ice.jpg" alt="벚꽃이 핀 도쿄의 작은 카페 창가, 얼음이 가득한 아이스커피와 얼음이 적은 아이스커피 두 잔" width="1600" height="900">
@@ -71,7 +105,13 @@
     <p class="quiet" data-ja="激しい事件も、速い展開もない。ただ、カップが冷める速さだけゆっくりと、そばにいた人の居場所を数える物語を書き留めている。一話に一度で充分だ。">강한 사건도, 빠른 전개도 없습니다. 대신 컵이 식는 속도만큼 천천히, 곁에 있던 사람의 자리를 세어 보는 이야기를 적어 둡니다. 한 화에 한 번이면 충분합니다.</p>
   </section>
 
-  <div class="section-head">
+  <div class="cta-row">
+    <a class="btn primary" href="s2-ep-10.html" data-ja="最新話を読む · シーズン2 第10話（完結）">최신화 읽기 · 시즌 2 10화</a>
+    <a class="btn" href="#season-2" data-ja="シーズン2 を見る">시즌 2 보기</a>
+    <a class="btn" href="https://www.youtube.com/@between_us_after" target="_blank" rel="noopener" data-ja="YouTube チャンネル ↗">유튜브 채널 ↗</a>
+  </div>
+
+  <div class="section-head" id="season-2">
     <h2 data-ja="シーズン2 · 私たちはいつも、一駅ずつ遅かった">시즌 2 · 우리는 항상 한 정거장씩 늦었다</h2><span data-ja="毎週月・水・金21時 · 新連載">매주 월·수·금 밤 9시 · 새 연재</span>
   </div>
 
@@ -79,7 +119,7 @@
     <a class="ep-card" href="s2-ep-01.html">
       <div class="thumb"><img src="assets/img/s2_ep01_reunion.jpg" alt="밤의 전철 문 옆, 4년 만에 마주 선 남자와 여자가 서로를 바라보는 장면" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第1話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 1 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第1話">시즌 2 · 제 1 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="あの日、君は降りなかった。">그날, 너는 내리지 않았다</h3>
         <p class="ep-ja" data-ja="그날, 너는 내리지 않았다">あの日、君は降りなかった。</p>
         <p class="ep-ex" data-ja="東京出張三日目、退勤時間の電車。四年ぶりに会ったハルカが、あと一駅だけ一緒に乗ろうと言った。僕は降りなかった。">도쿄 출장 사흘째, 퇴근 시간의 전철. 4년 만에 만난 하루카가 한 정거장만 더 같이 타자고 했다. 나는 내리지 않았다.</p>
@@ -89,7 +129,7 @@
     <a class="ep-card" href="s2-ep-02.html">
       <div class="thumb"><img src="assets/img/s2_ep02_lang_table.jpg" alt="도쿄의 작은 모임방, 긴 나무 테이블 위의 종이 이름표와 펼친 공책" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第2話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 2 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第2話">시즌 2 · 제 2 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="同じ駅で降りますか？">우리, 같은 역에서 내려요?</h3>
         <p class="ep-ja" data-ja="우리, 같은 역에서 내려요?">同じ駅で降りますか？</p>
         <p class="ep-ex" data-ja="七年前、言語交換の集まりの三番目の席。名前を聞き、路線図を一緒に見て、次の土曜にカフェで会うことになった。">7년 전, 언어교류 모임의 세 번째 자리. 이름을 묻고, 노선도를 함께 보고, 다음 토요일에 카페에서 만나기로 했다.</p>
@@ -99,7 +139,7 @@
     <a class="ep-card" href="s2-ep-03.html">
       <div class="thumb"><img src="assets/img/s2_ep03_cafe_fix.jpg" alt="오후의 카페 창가, 펼친 공책을 사이에 두고 마주 앉은 두 사람과 커피 두 잔" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第3話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 3 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第3話">시즌 2 · 제 3 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="友達だから言えること。">친구라서 할 수 있는 말</h3>
         <p class="ep-ja" data-ja="친구라서 할 수 있는 말">友達だから言えること。</p>
         <p class="ep-ex" data-ja="彼氏の話を聞いてほしいというメッセージ。聞いてくれるだけでいいと言うハルカ。「友だち」という言葉が少し痛んだ夜。">남자친구 이야기를 들어 달라는 메시지. 들어주는 것만으로도 괜찮다고 말하는 하루카. 친구라는 단어가 조금 아팠던 밤.</p>
@@ -109,7 +149,7 @@
     <a class="ep-card" href="s2-ep-04.html">
       <div class="thumb"><img src="assets/img/s2_ep04_study.jpg" alt="오후의 카페 창가, 펼친 공책을 사이에 두고 마주 앉은 두 사람" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第4話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 4 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第4話">시즌 2 · 제 4 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="本当は、私も気づいていた。">사실은 나도 알고 있었다</h3>
         <p class="ep-ja" data-ja="사실은 나도 알고 있었다">本当は、私も気づいていた。</p>
         <p class="ep-ex" data-ja="ドユンが私の名前を呼ぶその呼び方。恋人の話をしてもいやな顔をしない人。ある晩、別れを切り出し、その頃からドユンのほうから連絡が減った。">도윤이 내 이름을 부르는 방식. 남자친구 이야기를 해도 싫은 표정을 짓지 않던 사람. 어느 저녁 헤어지자는 말을 꺼냈고, 그 무렵 도윤이 먼저 연락을 줄였다.</p>
@@ -119,7 +159,7 @@
     <a class="ep-card" href="s2-ep-05.html">
       <div class="thumb"><img src="assets/img/s2_ep05_table.jpg" alt="따뜻한 등불이 드리운 식당 테이블, 손을 흔드는 남자와 그 옆에 앉은 여자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第5話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 5 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第5話">시즌 2 · 제 5 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="君に紹介された恋人。">너에게 소개받은 여자친구</h3>
         <p class="ep-ja" data-ja="너에게 소개받은 여자친구">君に紹介された恋人。</p>
         <p class="ep-ex" data-ja="ドユンが紹介してくれたのは、初めて見る女性だった。言葉がはっきりしていて、相手の話によくうなずく人。帰りの電車で、ドアに映った自分の顔があまりに平気そうで、少し笑えた。">도윤이 소개해 준 사람은 처음 보는 여자였다. 말이 또렷하고, 상대의 말에 고개를 잘 끄덕이는 사람. 돌아오는 전철에서 문에 비친 내 얼굴이 너무 멀쩡해서 조금 웃겼다.</p>
@@ -129,7 +169,7 @@
     <a class="ep-card" href="s2-ep-06.html">
       <div class="thumb"><img src="assets/img/s2_ep06_walk.jpg" alt="밤거리를 나란히 걷는 남자와 여자, 멀리 역사 입구 불빛" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第6話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 6 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第6話">시즌 2 · 제 6 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="今度は、僕が去る番だった。">이번에는 내가 떠날 차례였다</h3>
         <p class="ep-ja" data-ja="이번에는 내가 떠날 차례였다">今度は、僕が去る番だった。</p>
         <p class="ep-ex" data-ja="韓国に帰ると告げた夜から、二人の駅は少しずつ近づいていく。定食屋の帰り道、一つ先の駅まで乗った電車、そして消えてしまったメッセージの前半。">한국에 돌아가기로 했다고 보낸 메시지. 그 뒤로 남은 것은 정식집의 밥 한 그릇과, 한 정거장만 더 타자는 말과, 잠금 화면에 잠깐 떴다가 사라진 문장 앞부분이었다.</p>
@@ -139,7 +179,7 @@
     <a class="ep-card" href="s2-ep-07.html">
       <div class="thumb"><img src="assets/img/s2_ep07_chat.jpg" alt="밤, 책상에 앉아 휴대폰 화면을 내려다보는 남자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第7話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 7 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第7話">시즌 2 · 제 7 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="行かないでと言っていたら。">가지 말라고 했다면</h3>
         <p class="ep-ja" data-ja="가지 말라고 했다면">行かないでと言っていたら。</p>
         <p class="ep-ex" data-ja="スマホに残ったのは「メッセージは削除されました」という表示だけだった。通知では確かに前半を見たのに、その先は読めなかった。韓国で過ごした四年、そして飛行機を降りる直前に開いた古いトーク画面。">휴대폰에 남은 것은 '메시지가 삭제되었습니다'라는 표시뿐이었다. 알림에서 분명 앞부분을 봤는데, 그다음은 읽지 못했다. 한국에서 보낸 4년, 그리고 비행기에서 내리기 직전 다시 열어 본 오래된 대화방.</p>
@@ -149,7 +189,7 @@
     <a class="ep-card" href="s2-ep-08.html">
       <div class="thumb"><img src="assets/img/s2_ep08_message.jpg" alt="밤, 창가 책상에 앉아 휴대폰으로 긴 문장을 쓰다 지운 여자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第8話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 8 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第8話">시즌 2 · 제 8 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="送れなかった言葉はどこへ行くんだろう。">보내지 못한 말은 어디로 갈까</h3>
         <p class="ep-ja" data-ja="보내지 못한 말은 어디로 갈까">送れなかった言葉はどこへ行くんだろう。</p>
         <p class="ep-ex" data-ja="ドユンが韓国に帰る前の日、ハルカは文を三回書いた。「本当は、行かないでって言いたかった。」送信ボタンを押してすぐに消したそのメッセージ。四年が過ぎ、電車のドアのそばで再び出会った彼は――。">도윤이 한국으로 돌아가기 전날, 하루카는 문장을 세 번 썼다. 「本当は、行かないでって言いたかった。」 전송 버튼을 누르고 곧바로 지운 그 메시지. 4년이 흐른 뒤, 전철 문 옆에서 다시 마주친 남자는……</p>
@@ -159,7 +199,7 @@
     <a class="ep-card" href="s2-ep-09.html">
       <div class="thumb"><img src="assets/img/s2_ep09_reunion.jpg" alt="밤, 만원 전철에서 문 옆 남자를 바라보는 단발의 여자(뒷모습)" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第9話 &lt;span class=&quot;badge&quot;&gt;YouTube公開&lt;/span&gt;">시즌 2 · 제 9 화 <span class="badge">유튜브 공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第9話">시즌 2 · 제 9 화</span><span class="badge" data-ja="YouTube">유튜브</span></div>
         <h3 data-ja="どうして私たちは、いつも遅かったんだろう。">우리는 왜 항상 늦었을까</h3>
         <p class="ep-ja" data-ja="우리는 왜 항상 늦었을까">どうして私たちは、いつも遅かったんだろう。</p>
         <p class="ep-ex" data-ja="「もう一駅だけ、一緒に乗らない？」四年ぶりに再会した満員電車で、ハルカはドユンにそう言った。駅のカフェで向かい合い、あの日消したメッセージの話をする。そして「ドユン、今、好きな人いる？」——。">「한 정거장만 더 같이 타지 않을래?」 4년 만에 다시 만난 만원 전철에서 하루카는 도윤에게 그렇게 말했다. 역 안 카페에서 마주 앉아, 그날 지운 메시지 이야기를 꺼낸다. 그리고 「도윤, 지금 좋아하는 사람 있어?」……</p>
@@ -169,7 +209,7 @@
     <a class="ep-card" href="s2-ep-10.html">
       <div class="thumb"><img src="assets/img/s2_ep10_station.jpg" alt="밤 역사 통로, 마주 서서 서로를 바라보는 단발의 여자와 짙은 남색 코트의 남자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="シーズン2 · 第10話（完結） &lt;span class=&quot;badge&quot;&gt;先行公開&lt;/span&gt;">시즌 2 · 제 10 화 · 최종화 <span class="badge">웹 선공개</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="シーズン2 · 第10話（完結）">시즌 2 · 제 10 화 · 최종화</span><span class="badge" data-ja="先行公開">웹 선공개</span></div>
         <h3 data-ja="今日は同じ駅で降りよう。">이번 역에서는 내리지 않을게</h3>
         <p class="ep-ja" data-ja="이번 역에서는 내리지 않을게">今日は同じ駅で降りよう。</p>
         <p class="ep-ex" data-ja="「ちゃんと話してもいい？」 駅の出口で、ドユンは四年ぶりに本当の気持ちを口にする。そして二人は「次に会う日」を決めた——。シーズン2、最終話。">「제대로 이야기해도 될까?」 역 출구에서 도윤은 4년 만에 진심을 꺼낸다. 그리고 두 사람은 「다음에 만날 날」을 정한다——. 시즌 2, 최종화.</p>
@@ -177,7 +217,7 @@
     </a>
   </div>
 
-  <div class="section-head" style="margin-top:56px">
+  <div class="section-head" id="season-1" style="margin-top:56px">
     <h2 data-ja="「氷は少なめで」 · 全10話完結">「얼음은 조금만」 · 10부작 완결</h2><span data-ja="全10話を読み返す">전 10화 다시 읽기</span>
   </div>
 
@@ -185,7 +225,7 @@
     <a class="ep-card" href="ep-01.html">
       <div class="thumb"><img src="assets/img/ice-phone.jpg" alt="밤의 방, 침대에 기대어 전화를 듣는 남자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第1話">제 1 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第1話">제 1 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="私たち、もうやめようか。">우리 그만할까?</h3>
         <p class="ep-ja" data-ja="우리 그만할까?">私たち、もうやめようか。</p>
         <p class="ep-ex" data-ja="23分17秒の通話が終わって、電子レンジが回る1分30秒のあいだ、メッセージは一通も来なかった。氷は少なめで。">23분 17초의 통화가 끝나고, 전자레인지가 도는 1분 30초 동안 아무 메시지도 오지 않았다. 얼음은 조금만.</p>
@@ -195,7 +235,7 @@
     <a class="ep-card" href="ep-02.html">
       <div class="thumb"><img src="assets/img/ice-bed.jpg" alt="밤에 침대에 누워 전화를 듣는 남자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第2話">제 2 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第2話">제 2 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="今も、二つ手に取る。">아직도 두 개를 집는다</h3>
         <p class="ep-ja" data-ja="아직도 두 개를 집는다">いつもの、二つ。</p>
         <p class="ep-ex" data-ja="別れて三週間。コンビニでカフェラテをもう一つ手に取って、また戻した。手はまだ、一人分を覚えていない。">헤어진 지 3주. 편의점에서 카페라테를 하나 더 집었다가 도로 넣었다. 손이 아직 하나를 모른다.</p>
@@ -205,7 +245,7 @@
     <a class="ep-card" href="ep-03.html">
       <div class="thumb"><img src="assets/img/ice-fridge.jpg" alt="밤의 부엌, 열린 냉장고 앞에 선 여자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第3話">제 3 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第3話">제 3 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="もう、四つで足りるから。">이제 네 개면 충분해서</h3>
         <p class="ep-ja" data-ja="이제 네 개면 충분해서">もう、四つで足りるから。</p>
         <p class="ep-ex" data-ja="ひとりで食べるのに六個も要るだろうか。四個入りを選んだ。冷蔵庫の扉には、あの日のメモがそのまま貼ってあった。">혼자 먹는데 여섯 개나 필요할까. 네 개짜리를 골랐다. 냉장고 문에는 그날의 메모가 그대로 붙어 있었다.</p>
@@ -215,7 +255,7 @@
     <a class="ep-card" href="ep-04.html">
       <div class="thumb"><img src="assets/img/ice-date-cafe.jpg" alt="도쿄의 작은 카페 창가에 마주 앉은 두 사람과 아이스커피 두 잔" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第4話">제 4 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第4話">제 4 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="氷は少なめでお願いします。">얼음은 조금만 넣어주세요</h3>
         <p class="ep-ja" data-ja="얼음은 조금만 넣어주세요">氷は少なめでお願いします。</p>
         <p class="ep-ex" data-ja="お見合い、最初の会話、半分ほど空いた水のグラス。その日初めて聞いた一言が、二年を作った。">소개팅, 첫 대화, 반쯤 비어 있던 물컵. 그날 처음 들은 한 문장이 2년을 만들었다.</p>
@@ -225,7 +265,7 @@
     <a class="ep-card" href="ep-05.html">
       <div class="thumb"><img src="assets/img/ice-egg-market.jpg" alt="저녁의 일본 마트, 계란 열 개짜리를 든 남자와 여섯 개짜리를 든 여자" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第5話">제 5 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第5話">제 5 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="卵は六個入りで。">계란은 여섯 개짜리로</h3>
         <p class="ep-ja" data-ja="계란은 여섯 개짜리로">卵は六個入りで。</p>
         <p class="ep-ex" data-ja="十個入りを手に取って、六個入りに変えた。明日も来て食べればいいじゃないか、その言葉が好きだった。">열 개짜리를 집었다가 여섯 개로 바꿨다. 내일도 와서 먹으면 되잖아, 그 말이 좋았다.</p>
@@ -235,7 +275,7 @@
     <a class="ep-card" href="ep-06.html">
       <div class="thumb"><img src="assets/img/ice-sofa-mail.jpg" alt="밤의 거실, 소파에서 잠든 남자에게 담요를 덮어주는 여자와 탁자 위에서 희미하게 빛나는 휴대폰" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第6話">제 6 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第6話">제 6 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="タオルはそう干すんじゃないよ。">수건은 그렇게 너는 게 아니야</h3>
         <p class="ep-ja" data-ja="수건은 그렇게 너는 게 아니야">タオルはそう干すんじゃないよ。</p>
         <p class="ep-ex" data-ja="タオルは斜めに、靴下はベッドの下に。それなのに冷蔵庫には私の好きなプリンがあった。そしてある日、韓国本社の話が出た。">수건은 비뚤게, 양말은 침대 밑에. 그런데 냉장고에는 내가 좋아하는 푸딩이 있었다. 그리고 어느 날, 한국 본사 이야기가 나왔다.</p>
@@ -245,7 +285,7 @@
     <a class="ep-card" href="ep-07.html">
       <div class="thumb"><img src="assets/img/ice-airport-collar.jpg" alt="공항 출발층, 여자의 두 손이 남자의 코트 깃을 정리해 주는 장면" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第7話">제 7 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第7話">제 7 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="着いたら連絡してね。">도착하면 연락해</h3>
         <p class="ep-ja" data-ja="도착하면 연락해">着いたら連絡してね。</p>
         <p class="ep-ex" data-ja="着いた写真は送った。来月会おうという約束は一度延びて、その次の月にも行けなかった。">도착 사진은 보냈다. 다음 달에 보자던 약속은 한 번 미뤄졌고, 그다음 달에도 가지 못했다.</p>
@@ -255,7 +295,7 @@
     <a class="ep-card" href="ep-08.html">
       <div class="thumb"><img src="assets/img/ice_night_phone.jpg" alt="밤의 도쿄 원룸, 침대에 기대어 휴대폰을 오래 들여다보는 여자와 식어 가는 차" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第8話">제 8 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第8話">제 8 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="大丈夫って、何回言ったんだろう。">괜찮다는 말이 늘었다</h3>
         <p class="ep-ja" data-ja="괜찮다는 말이 늘었다">大丈夫って、何回言ったんだろう。</p>
         <p class="ep-ex" data-ja="大丈夫だと送った返事、8分の通話、また大丈夫の一言。大丈夫が増えた分だけ、言えなかった話も増えた。">괜찮다고 보낸 답장, 8분짜리 통화, 또 괜찮다고 한 마디. 괜찮다는 말이 늘어난 만큼 하지 못한 이야기도 늘었다.</p>
@@ -265,7 +305,7 @@
     <a class="ep-card" href="ep-09.html">
       <div class="thumb"><img src="assets/img/ice_cafe_remember.jpg" alt="해 질 무렵의 작은 카페, 창가의 나무 테이블과 커피 두 잔" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第9話">제 9 화</span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第9話">제 9 화</span><span class="badge badge-done" data-ja="完結">완결</span></div>
         <h3 data-ja="久しぶり。元気にしてる？">오랜만이야. 잘 지내?</h3>
         <p class="ep-ja" data-ja="오랜만이야. 잘 지내?">久しぶり。元気にしてる？</p>
         <p class="ep-ex" data-ja="東京出張、三泊四日。一年ぶりの東京は少し変わっていて、初めて会ったカフェは同じ場所にそのままあった。">도쿄 출장 3박 4일. 1년 만의 도쿄는 조금 달라져 있었고, 처음 만났던 카페는 그 자리에 그대로 있었다.</p>
@@ -275,7 +315,7 @@
     <a class="ep-card" href="ep-10.html">
       <div class="thumb"><img src="assets/img/ice_short_hair.jpg" alt="저녁의 작은 카페 문이 열리고 짧은 단발이 된 여자가 들어서는 장면" loading="lazy"></div>
       <div class="ep-body">
-        <span class="ep-no" data-ja="第10話 &lt;span class=&quot;badge&quot;&gt;完結&lt;/span&gt;">제 10 화 <span class="badge">완결</span></span>
+        <div class="ep-meta"><span class="ep-no" data-ja="第10話">제 10 화</span><span class="badge" data-ja="最終話">최종화</span></div>
         <h3 data-ja="氷は、今も少なめ？">아직도 얼음은 조금만 넣어?</h3>
         <p class="ep-ja" data-ja="아직도 얼음은 조금만 넣어?">氷は、今も少なめ？</p>
         <p class="ep-ex" data-ja="一年ぶりのコーヒー二杯。短くなった髪、変わった氷の量、そして来月の第二土曜日。">1년 만의 커피 두 잔. 짧아진 머리, 달라진 얼음의 양, 그리고 다음 달 둘째 주 토요일.</p>
@@ -327,6 +367,6 @@
   <p class="copyright">© 2026 Between Us, After · 私たちの、そのあとで</p>
 </footer>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=20261224a"></script>
 </body>
 </html>

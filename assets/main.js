@@ -37,6 +37,49 @@
     onScroll();
   }
 
+  /* ---------- table of contents drawer ---------- */
+  var rootEl = document.documentElement;
+  var menuBtn = document.querySelector(".menu-toggle");
+  var drawer = document.getElementById("site-drawer");
+  var backdrop = document.getElementById("drawer-backdrop");
+  if (menuBtn && drawer) {
+    var setDrawer = function (on) {
+      if (on) rootEl.classList.add("drawer-open");
+      else rootEl.classList.remove("drawer-open");
+      menuBtn.setAttribute("aria-expanded", on ? "true" : "false");
+      drawer.setAttribute("aria-hidden", on ? "false" : "true");
+      if (on) {
+        var c = drawer.querySelector(".drawer-close");
+        if (c) try { c.focus({ preventScroll: true }); } catch (e) { c.focus(); }
+      } else if (document.activeElement && drawer.contains(document.activeElement)) {
+        try { menuBtn.focus({ preventScroll: true }); } catch (e) { menuBtn.focus(); }
+      }
+    };
+    menuBtn.addEventListener("click", function () {
+      setDrawer(!rootEl.classList.contains("drawer-open"));
+    });
+    if (backdrop) backdrop.addEventListener("click", function () { setDrawer(false); });
+    var closeBtn = drawer.querySelector(".drawer-close");
+    if (closeBtn) closeBtn.addEventListener("click", function () { setDrawer(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && rootEl.classList.contains("drawer-open")) setDrawer(false);
+    });
+    drawer.addEventListener("click", function (e) {
+      var t = e.target;
+      while (t && t !== drawer) {
+        if (t.tagName === "A") { setDrawer(false); break; }
+        t = t.parentNode;
+      }
+    });
+    var openers = document.querySelectorAll("[data-menu-open]");
+    for (var oi = 0; oi < openers.length; oi++) {
+      openers[oi].addEventListener("click", function (e) {
+        e.preventDefault();
+        setDrawer(true);
+      });
+    }
+  }
+
   /* ---------- one-line notes (browser only) ---------- */
   var form = document.getElementById("note-form");
   if (form) {
@@ -118,6 +161,8 @@
     try { lang = localStorage.getItem(KEY); } catch (e) { lang = null; }
   }
   if (lang !== "ja") lang = "ko";
+  /* pages without a language switch (Season 1, contact, privacy) stay Korean */
+  if (!document.querySelector(".lang-switch") && !document.querySelector("[data-ja]")) lang = "ko";
 
   function applyJa(on) {
     document.documentElement.setAttribute("lang", on ? "ja" : "ko");

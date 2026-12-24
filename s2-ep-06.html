@@ -14,34 +14,77 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261216b">
+<link rel="stylesheet" href="assets/style.css?v=20261224a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
 <script>try{var t=localStorage.getItem('1am-theme');if(t==='paper')document.documentElement.setAttribute('data-theme','paper');}catch(e){}</script>
 </head>
 
 <body>
-
+<div id="progress"></div>
 <header class="site-header">
   <div class="header-in">
     <a class="brand" href="index.html"><b>Between Us, After</b><span>BUA</span></a>
-    <nav class="nav">
-      <a href="s2-ep-01.html" data-ja="S2 第1話">S2 1화</a>
-      <a href="s2-ep-02.html" data-ja="S2 第2話">S2 2화</a>
-      <a href="s2-ep-03.html" data-ja="S2 第3話">S2 3화</a>
-      <a href="s2-ep-04.html" data-ja="S2 第4話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 4화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-05.html" data-ja="S2 第5話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 5화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-06.html" style="color:var(--ink)" data-ja="S2 第6話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 6화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-07.html" data-ja="S2 第7話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 7화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-08.html" data-ja="S2 第8話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 8화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-09.html" data-ja="S2 第9話 &lt;span class=&quot;badge&quot;&gt;YouTube&lt;/span&gt;">S2 9화 <span class="badge">유튜브</span></a>
-      <a href="s2-ep-10.html" data-ja="S2 第10話 &lt;span class=&quot;badge&quot;&gt;先行公開&lt;/span&gt;">S2 10화 <span class="badge">웹 선공개</span></a>
-      <a href="ep-01.html" class="hide-sm" data-ja="「氷は少なめで」">「얼음은 조금만」</a>
-      <a href="about.html" class="hide-sm" data-ja="この場所">이 공간</a>
+    <div class="header-tools">
       <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="ko" class="on" aria-pressed="true">한국어</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button></span>
       <button class="theme-toggle" type="button" aria-label="종이 모드로 보기">☀</button>
-    </nav>
+      <button class="menu-toggle" type="button" aria-controls="site-drawer" aria-expanded="false"><span class="menu-ico" aria-hidden="true"></span><span class="menu-txt" data-ja="目次">목차</span></button>
+    </div>
   </div>
 </header>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="site-drawer" id="site-drawer" aria-label="목차" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="drawer-title" data-ja="目次">목차</span>
+    <button class="drawer-close" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="drawer-scroll">
+    <section class="drawer-group">
+      <h2 class="drawer-season">
+        <span class="ds-kicker">SEASON 2</span>
+        <span class="ds-name" data-ja="私たちはいつも、一駅ずつ遅かった">우리는 항상 한 정거장씩 늦었다</span>
+        <span class="ds-sub" data-ja="毎週月・水・金 21時 · 第10話（完結）">매주 월·수·금 밤 9시 · 10화 최종화</span>
+      </h2>
+      <ol class="drawer-list">
+          <li><a class="drawer-link" href="s2-ep-01.html"><span class="dl-no">EP.01</span><span class="dl-title" data-ja="あの日、君は降りなかった。">그날, 너는 내리지 않았다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-02.html"><span class="dl-no">EP.02</span><span class="dl-title" data-ja="同じ駅で降りますか？">우리, 같은 역에서 내려요?</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-03.html"><span class="dl-no">EP.03</span><span class="dl-title" data-ja="友達だから言えること。">친구라서 할 수 있는 말</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-04.html"><span class="dl-no">EP.04</span><span class="dl-title" data-ja="本当は、私も気づいていた。">사실은 나도 알고 있었다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-05.html"><span class="dl-no">EP.05</span><span class="dl-title" data-ja="君に紹介された恋人。">너에게 소개받은 여자친구</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-06.html" aria-current="page"><span class="dl-no">EP.06</span><span class="dl-title" data-ja="今度は、僕が去る番だった。">이번에는 내가 떠날 차례였다</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-07.html"><span class="dl-no">EP.07</span><span class="dl-title" data-ja="行かないでと言っていたら。">가지 말라고 했다면</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-08.html"><span class="dl-no">EP.08</span><span class="dl-title" data-ja="送れなかった言葉はどこへ行くんだろう。">보내지 못한 말은 어디로 갈까</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-09.html"><span class="dl-no">EP.09</span><span class="dl-title" data-ja="どうして私たちは、いつも遅かったんだろう。">우리는 왜 항상 늦었을까</span><span class="dl-badge is-accent" data-ja="YouTube">유튜브</span></a></li>
+          <li><a class="drawer-link" href="s2-ep-10.html"><span class="dl-no">EP.10</span><span class="dl-title" data-ja="今日は同じ駅で降りよう。">이번 역에서는 내리지 않을게</span><span class="dl-badge is-accent" data-ja="先行公開">웹 선공개</span></a></li>
+      </ol>
+    </section>
+    <section class="drawer-group">
+      <h2 class="drawer-season">
+        <span class="ds-kicker">SEASON 1</span>
+        <span class="ds-name" data-ja="氷は少なめで">얼음은 조금만</span>
+        <span class="ds-sub" data-ja="全10話 完結">전 10화 완결</span>
+      </h2>
+      <ol class="drawer-list">
+          <li><a class="drawer-link" href="ep-01.html"><span class="dl-no">EP.01</span><span class="dl-title" data-ja="私たち、もうやめようか。">우리 그만할까?</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-02.html"><span class="dl-no">EP.02</span><span class="dl-title" data-ja="今も、二つ手に取る。">아직도 두 개를 집는다</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-03.html"><span class="dl-no">EP.03</span><span class="dl-title" data-ja="もう、四つで足りるから。">이제 네 개면 충분해서</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-04.html"><span class="dl-no">EP.04</span><span class="dl-title" data-ja="氷は少なめでお願いします。">얼음은 조금만 넣어주세요</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-05.html"><span class="dl-no">EP.05</span><span class="dl-title" data-ja="卵は六個入りで。">계란은 여섯 개짜리로</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-06.html"><span class="dl-no">EP.06</span><span class="dl-title" data-ja="タオルはそう干すんじゃないよ。">수건은 그렇게 너는 게 아니야</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-07.html"><span class="dl-no">EP.07</span><span class="dl-title" data-ja="着いたら連絡してね。">도착하면 연락해</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-08.html"><span class="dl-no">EP.08</span><span class="dl-title" data-ja="大丈夫って、何回言ったんだろう。">괜찮다는 말이 늘었다</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-09.html"><span class="dl-no">EP.09</span><span class="dl-title" data-ja="久しぶり。元気にしてる？">오랜만이야. 잘 지내?</span><span class="dl-badge" data-ja="完結">완결</span></a></li>
+          <li><a class="drawer-link" href="ep-10.html"><span class="dl-no">EP.10</span><span class="dl-title" data-ja="氷は、今も少なめ？">아직도 얼음은 조금만 넣어?</span><span class="dl-badge is-accent" data-ja="最終話">최종화</span></a></li>
+      </ol>
+    </section>
+    <section class="drawer-group">
+      <div class="drawer-extra">
+        <a href="about.html"><span data-ja="この場所">이 공간</span><span aria-hidden="true">→</span></a>
+        <a class="yt" href="https://www.youtube.com/@between_us_after" target="_blank" rel="noopener"><span data-ja="YouTube チャンネル">유튜브 채널</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div>
+</aside>
 
 <main class="article">
   <div class="narrow">
@@ -154,9 +197,10 @@
       </div>
     </div>
 
-    <nav class="ep-nav">
-      <a class="btn" href="s2-ep-05.html" data-ja="← 第5話 · 君に紹介された恋人。">← 5화 · 너에게 소개받은 여자친구</a>
-      <a class="btn primary" href="index.html" data-ja="一覧へ →">목록으로 →</a>
+    <nav class="ep-nav" aria-label="화 이동">
+      <a class="btn ep-prev" href="s2-ep-05.html"><span class="nav-lbl"><span class="nav-short" data-ja="← 第5話">← 5화</span><span class="nav-long" data-ja="君に紹介された恋人。">너에게 소개받은 여자친구</span></span></a>
+      <a class="btn ep-toc" href="index.html" data-menu-open><span data-ja="目次">목차</span></a>
+      <a class="btn ep-next primary" href="s2-ep-07.html"><span class="nav-lbl"><span class="nav-short" data-ja="第7話 →">7화 →</span><span class="nav-long" data-ja="行かないでと言っていたら。">가지 말라고 했다면</span></span></a>
     </nav>
 
     <section class="comments">
@@ -210,6 +254,6 @@
   <p class="copyright">© 2026 Between Us, After · 私たちの、そのあとで</p>
 </footer>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=20261224a"></script>
 </body>
 </html>
